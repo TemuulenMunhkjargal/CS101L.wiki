@@ -4,6 +4,7 @@ The Rules.
 > 1. Encode a string
 > 2. Decode a string
 > Q. Quit
+
 * If the user chooses anything other than 1, 2,or Q, they get an error and it tries again.
 * If they want to encrypt a word or sentence, ask for the phrase and then ask for the # to shiftby, once you encrypt the string, output the result to the user.
 * If they want to decrypt a word or sentence, ask for the string and the # of to shift by.  Then display the decrypted string to the user.
