@@ -2,7 +2,9 @@ The Caesar Cipher is an encryption/decryption method that shifts the alphabet.  
 The Rules.
 * The main program loop should ask the user if they want to.
 > 1. Encode a string
+
 > 2. Decode a string
+
 > Q. Quit
 
 * If the user chooses anything other than 1, 2,or Q, they get an error and it tries again.
