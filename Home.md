@@ -7,4 +7,4 @@ This is the homepage of my github repository for CS101L.
 
 * [Assignment 5](https://github.com/TemuulenMunhkjargal/CS101L/wiki/Assignment-5)
 
-[Assignment 6](https://github.com/TemuulenMunhkjargal/CS101L/wiki/Assignment-6)
+* [Assignment 6](https://github.com/TemuulenMunhkjargal/CS101L/wiki/Assignment-6)
