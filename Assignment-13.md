@@ -18,7 +18,7 @@ Then we have Assignment15_Grades.py, which is used to test cases for our 3 funct
 
 We have our last 3 test cases included here
 6. The test_median_one() function checks if median() returns the correct median of a list.
-7. The test_median_two() function is the same, but checks a float value
+7. The test_median_two() function is the same, but checks a float value.
 8. The test_median_raises_ValueError() function tests if median() raises a ValueError when an empty list is passed.
 
 ![b3](https://github.com/TemuulenMunhkjargal/CS101L/blob/15b9d460483934bafdc3d5e74431d0bfa1e52ef9/Assignment_13/Screenshots/testgrades2.png)
